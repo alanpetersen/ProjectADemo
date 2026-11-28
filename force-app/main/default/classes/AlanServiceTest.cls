@@ -25,6 +25,6 @@ private class AlanServiceTest {
     @isTest
     static void testSaySomething() {
         String response = AlanService.saySomething();
-        Alert.isTrue(response != null);
+        Assert.isTrue(response != null);
     }
 }
