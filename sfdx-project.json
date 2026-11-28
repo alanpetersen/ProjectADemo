@@ -2,11 +2,16 @@
   "packageDirectories": [
     {
       "path": "force-app",
-      "default": true
+      "default": true,
+      "package": "ProjectADemo"
     }
   ],
   "name": "A",
   "namespace": "",
   "sfdcLoginUrl": "https://login.salesforce.com",
-  "sourceApiVersion": "68.0"
+  "sourceApiVersion": "68.0",
+  "packageAliases": {
+    "ProjectADemo": "0Hoiw0000000P1dCAE",
+    "ProjectADemo@1.0.0-4": "04tiw000004ossXAAQ"
+  }
 }
